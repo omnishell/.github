@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Omni framework
+    url: https://github.com/omnishell/omni
+    about: Read the framework documentation and inspect the Omni repository.
+  - name: Security policy
+    url: https://github.com/omnishell/.github/blob/main/SECURITY.md
+    about: Please report security vulnerabilities privately.

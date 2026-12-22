@@ -1,0 +1,47 @@
+name: Bug report
+description: Report a reproducible problem in an Omni project
+title: "[bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting a bug. Please provide enough detail to reproduce it.
+  - type: input
+    id: project
+    attributes:
+      label: Project
+      description: Which repository is affected?
+      placeholder: omni, provider, contexts, debug, hardware, finance, g, mail, otp, preprint, prj, social, web, wiki
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run ...
+        2. See error ...
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include OS, Bash version, and relevant tool versions.
+      placeholder: |
+        OS:
+        Bash:
+        Omni commit:
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output or logs
+      render: shell

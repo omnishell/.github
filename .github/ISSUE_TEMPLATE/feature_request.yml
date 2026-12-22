@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest a new feature or improvement for an Omni project
+title: "[feature]: "
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project
+      description: Which repository is this request for?
+      placeholder: omni, provider, contexts, debug, hardware, finance, g, mail, otp, preprint, prj, social, web, wiki
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What problem would this feature solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the behavior or interface you would like.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any workarounds or other approaches you considered.
