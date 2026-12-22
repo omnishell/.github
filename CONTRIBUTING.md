@@ -38,6 +38,10 @@ Adjust paths for the repository you are changing.
 - Explain what changed, why it changed, and how it was tested.
 - Make sure the pull request template checklist is complete.
 
+## Branch Protection
+
+The `main` branch is protected. Contributors must create changes on a branch outside `main` and open a pull request. Pull requests require at least one approving review from a code owner before merging.
+
 ## Code of Conduct
 
 All participants are expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
