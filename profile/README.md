@@ -31,7 +31,6 @@
 | [`omni`](https://github.com/omnishell/omni) | Core framework and environment manager for Bash |
 | [`provider`](https://github.com/omnishell/provider) | Official provider catalog for Omni tools and contexts |
 | [`contexts`](https://github.com/omnishell/contexts) | Official shared contexts collection |
-| [`tools`](https://github.com/omnishell/tools) | Official tools repository |
 
 ## Tools
 
